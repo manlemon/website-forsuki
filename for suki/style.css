@@ -1,0 +1,42 @@
+html {
+    height: 100%;
+    width: 100%;
+}
+
+@font-face {
+    font-family: 'Australian Mirages';
+    src: url('Australian Mirages.ttf') format('truetype');
+}
+
+h1 {
+    color: #D47474;
+    text-align: center;
+}
+body{
+    background-color: #EBF5EE;
+    font-family: 'Australian Mirages';
+}
+.bunny {
+    max-width: 200px;
+    height: auto;
+    display: block; 
+    margin-left: auto;
+    margin-right: auto;
+}
+.answerbuttons {
+    text-align: center;
+    word-space: 20px;
+}
+.links {
+    text-decoration: none;
+    color: #F41410;
+    padding: 15px 26px;
+    border: 2px solid #D1D8D3;
+    border-radius: 5px;
+    background-color: #E0ECEC;
+}
+
+.links:hover {
+    color: #ff0000;
+    border: 2px solid #ff0000;
+}
